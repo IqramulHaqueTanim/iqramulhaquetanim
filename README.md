@@ -1,6 +1,6 @@
 # Hi, I'm Iqramul Haque Tanim
 
-Computer Science and Engineering graduate from Dhaka, Bangladesh, teaching myself cybersecurity by building labs and writing up what I find. I'm looking for IT and cybersecurity roles, internships, and graduate programs.
+Computer Science and Engineering graduate from North South University, Dhaka, Bangladesh, teaching myself cybersecurity by building labs and writing up what I find. I'm looking for IT and cybersecurity roles, internships, and graduate programs.
 
 **Portfolio:** [iqramultanim.github.io](https://iqramultanim.github.io)
 
