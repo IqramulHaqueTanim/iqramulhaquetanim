@@ -8,9 +8,9 @@ Computer Science and Engineering graduate from North South University, Dhaka, Ba
 
 | Project | What it is | Tools |
 |---|---|---|
-| [SIEM Log Analysis & Alert Tuning](https://github.com/IqramulHaqueTanim/SIEM-Log-Analysis) | Splunk home lab with 5 MITRE ATT&CK-mapped detections, alert tuning, and 2 incident reports | Splunk, Sysmon, SPL |
+| [SIEM Log Analysis & Alert Tuning](https://github.com/IqramulHaqueTanim/SIEM-Log-Analysis) | Splunk home lab with 5 MITRE ATT&CK-mapped detections, alert tuning, and 2 incident reports | Splunk, Sysmon, SPL, Linux |
 | [Network Traffic Analysis](https://github.com/IqramulHaqueTanim/Network-Traffic-Analysis) | 3 malware packet-capture investigations, from PCAP to written report | Wireshark, NetworkMiner |
-| [Phishing Email Analysis](https://github.com/IqramulHaqueTanim/Phishing-Email-Analysis) | 5 phishing and extortion emails analysed from raw headers to IOCs | Python, PhishTool, CyberChef |
+| [Phishing Email Analysis](https://github.com/IqramulHaqueTanim/Phishing-Email-Analysis) | 5 phishing and extortion emails analysed from raw headers to IOCs | Python, PhishTool, CyberChef, Virustotal  |
 | [Ransomware Detection and Response](https://github.com/IqramulHaqueTanim/Ransomware-Detection-Response) | In progress: isolated lab to study ransomware behaviour and write detections | Windows & Linux VMs |
 
 ## Currently
